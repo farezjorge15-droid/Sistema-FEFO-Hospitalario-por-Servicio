@@ -259,9 +259,9 @@ with col_header_right:
                         del st.session_state[k]
                 st.rerun()
         with c_txt:
-            st.markdown('<div class="header-right-text">MSP Ecuador · Cuenca</div>', unsafe_allow_html=True)
+            st.markdown('<div class="header-right-text">MSP Ecuador · Cuenca · v2026-12-07</div>', unsafe_allow_html=True)
     else:
-        st.markdown('<div style="text-align: right;" class="header-right-text">MSP Ecuador · Cuenca</div>', unsafe_allow_html=True)
+        st.markdown('<div style="text-align: right;" class="header-right-text">MSP Ecuador · Cuenca · v2026-12-07</div>', unsafe_allow_html=True)
 
 st.markdown("<hr style='margin-top: 2px; margin-bottom: 15px; border-color: #e1e8f0;'>", unsafe_allow_html=True)
 
